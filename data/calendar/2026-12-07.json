@@ -1,0 +1,63 @@
+{
+ "week_start": "2026-12-07",
+ "week_end": "2026-12-13",
+ "generated_at": "2026-12-07 06:08 KST",
+ "events": [
+  {
+   "date": "2026-12-09",
+   "time": "04:00",
+   "title": "미국 11월 FOMC 금리결정",
+   "category": "통화정책",
+   "impact": "high",
+   "source": "연방준비제도"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "04:30",
+   "title": "연준 의장 기자회견",
+   "category": "통화정책",
+   "impact": "high",
+   "source": "연방준비제도"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "08:00",
+   "title": "룰루레몬 아슬레티카 실적",
+   "category": "실적",
+   "impact": "medium",
+   "source": "룰루레몬"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "08:00",
+   "title": "브로드컴(AVGO) 실적발표",
+   "category": "실적",
+   "impact": "medium",
+   "source": "브로드컴"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "08:00",
+   "title": "어도비(ADBE) 실적발표",
+   "category": "실적",
+   "impact": "medium",
+   "source": "어도비"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "22:30",
+   "title": "미국 11월 소비자물가지수(CPI)",
+   "category": "지표",
+   "impact": "high",
+   "source": "미 노동통계국"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "08:00",
+   "title": "코스트코 홀세일 실적발표",
+   "category": "실적",
+   "impact": "medium",
+   "source": "코스트코"
+  }
+ ]
+}
