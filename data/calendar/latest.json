@@ -1,63 +1,95 @@
 {
- "week_start": "2026-12-07",
- "week_end": "2026-12-13",
- "generated_at": "2026-12-07 06:08 KST",
+ "week_start": "2026-12-14",
+ "week_end": "2026-12-20",
+ "generated_at": "2026-12-14 13:10 KST",
  "events": [
   {
-   "date": "2026-12-09",
-   "time": "04:00",
-   "title": "미국 11월 FOMC 금리결정",
-   "category": "통화정책",
-   "impact": "high",
-   "source": "연방준비제도"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "04:30",
-   "title": "연준 의장 기자회견",
-   "category": "통화정책",
-   "impact": "high",
-   "source": "연방준비제도"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "08:00",
-   "title": "룰루레몬 아슬레티카 실적",
-   "category": "실적",
-   "impact": "medium",
-   "source": "룰루레몬"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "08:00",
-   "title": "브로드컴(AVGO) 실적발표",
-   "category": "실적",
-   "impact": "medium",
-   "source": "브로드컴"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "08:00",
-   "title": "어도비(ADBE) 실적발표",
-   "category": "실적",
-   "impact": "medium",
-   "source": "어도비"
-  },
-  {
-   "date": "2026-12-10",
+   "date": "2026-12-15",
    "time": "22:30",
-   "title": "미국 11월 소비자물가지수(CPI)",
+   "title": "미국 11월 PPI",
    "category": "지표",
    "impact": "high",
    "source": "미 노동통계국"
   },
   {
-   "date": "2026-12-11",
-   "time": "08:00",
-   "title": "코스트코 홀세일 실적발표",
+   "date": "2026-12-15",
+   "time": "23:00",
+   "title": "한국은행 의사록 공개",
+   "category": "통화정책",
+   "impact": "low",
+   "source": "한국은행"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "10:00",
+   "title": "중국 11월 실물지표",
+   "category": "지표",
+   "impact": "medium",
+   "source": "중국 국가통계국"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "22:30",
+   "title": "미국 11월 소매판매",
+   "category": "지표",
+   "impact": "medium",
+   "source": "미국 인구조사국"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "23:00",
+   "title": "이더리움 후디 업그레이드",
+   "category": "크립토",
+   "impact": "low",
+   "source": "Ethereum Foundation"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "22:15",
+   "title": "ECB 금리결정",
+   "category": "통화정책",
+   "impact": "medium",
+   "source": "유럽중앙은행"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "22:45",
+   "title": "ECB 기자회견",
+   "category": "통화정책",
+   "impact": "medium",
+   "source": "유럽중앙은행"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "",
+   "title": "ECB 통화정책회의",
+   "category": "통화정책",
+   "impact": "medium",
+   "source": "유럽중앙은행"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "00:00",
+   "title": "오라클 실적발표",
    "category": "실적",
    "impact": "medium",
-   "source": "코스트코"
+   "source": "Oracle"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "02:00",
+   "title": "오라클 컨퍼런스콜",
+   "category": "실적",
+   "impact": "medium",
+   "source": "Oracle"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "",
+   "title": "BOJ 금정위 결과",
+   "category": "통화정책",
+   "impact": "medium",
+   "source": "일본은행"
   }
  ]
 }
