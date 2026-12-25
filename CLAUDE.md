@@ -94,6 +94,7 @@
 
 ## 웹 (on-demand.html — GitHub Pages)
 3열: 리모컨(한국·미국 종목 검색 `data/kr-stocks.json`·`us-stocks.json`, 쇼츠/기업소개 포맷 토글) | 구글 관심 TOP30(`data/stock-trends.json`, 관리자 리셋 시만 갱신) | 최근 생성 영상(쇼츠 `data/on-demand/latest.json` + 기업소개 `data/on-demand-long/latest.json`, 씬 미리보기+YouTube 카피).
+`data/on-demand/index.json` — 종목·모드별 최신 브리핑 목록(`build_briefing_index.py`가 폴더를 훑어 생성, on-demand-video.yml이 커밋 때 갱신). 외부 앱이 읽으므로 필드명을 바꾸지 말 것.
 **관리자 탭**: 구글 로그인(허용 계정 sinlee01@gmail.com)으로만 열림 — GitHub 토큰 설정·순위 리셋. 실행 권한의 실질 경계는 PAT(localStorage, 미커밋).
 `calendar.html` — 주간 주요 일정 페이지(`data/calendar/latest.json`을 상대경로로 fetch, 토큰 불필요). 카카오 메시지 버튼과 on-demand.html 푸터에서 연결.
 
