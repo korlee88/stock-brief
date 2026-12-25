@@ -1,0 +1,202 @@
+{
+ "briefings": [
+  {
+   "ticker": "000660.KS",
+   "company_ko": "SK하이닉스",
+   "mode": "short",
+   "date": "2026-07-08",
+   "path": "data/on-demand/000660.KS/2026-07-08",
+   "title": "전일 -5.68% 급락, 현재 207만원대",
+   "top_news": "SK하이닉스, 280억 달러 규모 美 ADR 상장 수요예측 흥행"
+  },
+  {
+   "ticker": "003670.KS",
+   "company_ko": "포스코퓨처엠",
+   "mode": "short",
+   "date": "2026-08-09",
+   "path": "data/on-demand/003670.KS/2026-08-09",
+   "title": "경쟁사 대비 +5.63% 반등, 15만원대 안착",
+   "top_news": "포스코퓨처엠, 국내 배터리 업체와 LFP 양극재 장기 공급 계약 추진"
+  },
+  {
+   "ticker": "005930.KS",
+   "company_ko": "삼성전자",
+   "mode": "short",
+   "date": "2026-07-13",
+   "path": "data/on-demand/005930.KS/2026-07-13",
+   "title": "역대급 실적에도 -10.7% 빠졌어요",
+   "top_news": "삼성전자, 앤트로픽 AI칩 파운드리 수주…테슬라·엔비디아 이어 연속 낭보"
+  },
+  {
+   "ticker": "010600.KQ",
+   "company_ko": "KQ엔터테인먼트",
+   "mode": "long",
+   "date": "2026-09-03",
+   "path": "data/on-demand-long/010600.KQ/2026-09-03",
+   "title": "혹시 KQ엔터테인먼트 들어보셨나요, 여러분?",
+   "top_news": "에이티즈, '빌보드 200' 1위 달성 및 앨범 판매 호조"
+  },
+  {
+   "ticker": "010600.KQ",
+   "company_ko": "KQ엔터테인먼트",
+   "mode": "short",
+   "date": "2026-09-01",
+   "path": "data/on-demand/010600.KQ/2026-09-01",
+   "title": "다들 상장 전이라 오해하지만 코스닥 상장사예요",
+   "top_news": "에이티즈, 멤버 전원 7년 재계약…KQ엔터 상장 힘 싣는다"
+  },
+  {
+   "ticker": "083450.KQ",
+   "company_ko": "GST",
+   "mode": "short",
+   "date": "2026-07-08",
+   "path": "data/on-demand/083450.KQ/2026-07-08",
+   "title": "GST 주가 42,300원, 하루 만에 -4.84%네요",
+   "top_news": null
+  },
+  {
+   "ticker": "091440.KQ",
+   "company_ko": "한울소재과학",
+   "mode": "short",
+   "date": "2026-07-13",
+   "path": "data/on-demand/091440.KQ/2026-07-13",
+   "title": "다들 놓쳤지만, 하루 +19.76% 급등했어요",
+   "top_news": "한울소재과학, 자회사 JKM 반도체 소재 생산기지 구축 완료 및 양산 임박"
+  },
+  {
+   "ticker": "131760.KQ",
+   "company_ko": "파인텍",
+   "mode": "short",
+   "date": "2026-07-11",
+   "path": "data/on-demand/131760.KQ/2026-07-11",
+   "title": "다들 조용하다 했지만, 1,729원서 반등 중이에요",
+   "top_news": "파인텍, 삼성디스플레이 베트남과 57억 9천만 원 규모 OLED 제조장비 공급 계약 체결"
+  },
+  {
+   "ticker": "BYND",
+   "company_ko": "비욘드 미트",
+   "mode": "short",
+   "date": "2026-08-27",
+   "path": "data/on-demand/BYND/2026-08-27",
+   "title": "현재 주가 $14.30, 보합권이에요",
+   "top_news": "MILK BAR, 비욘드 미트와 제휴하여 새로운 식물성 옵션 출시"
+  },
+  {
+   "ticker": "DKS",
+   "company_ko": "딕스 스포팅 굿즈",
+   "mode": "short",
+   "date": "2026-08-27",
+   "path": "data/on-demand/DKS/2026-08-27",
+   "title": "전일 +4.30% 반등, 현재 $129.66",
+   "top_news": "DICK'S Sporting Goods, 핵심 사업 성장에도 Foot Locker 사업 부진으로 이익 압박"
+  },
+  {
+   "ticker": "FNGR",
+   "company_ko": "핑거모션",
+   "mode": "short",
+   "date": "2026-08-28",
+   "path": "data/on-demand/FNGR/2026-08-28",
+   "title": "왜 갑자기 $0.17까지 밀렸을까요?",
+   "top_news": "FingerMotion 주가, 지난 24시간 동안 11.26% 하락"
+  },
+  {
+   "ticker": "GEV",
+   "company_ko": "GE 버노바",
+   "mode": "short",
+   "date": "2026-09-17",
+   "path": "data/on-demand/GEV/2026-09-17",
+   "title": "하락 걱정 딛고 +4.79% 반등했어요",
+   "top_news": "GE Vernova CEO, 2027년 초 수주잔고 2천억 달러 달성 전망"
+  },
+  {
+   "ticker": "GPRO",
+   "company_ko": "고프로",
+   "mode": "long",
+   "date": "2026-09-08",
+   "path": "data/on-demand-long/GPRO/2026-09-08",
+   "title": "혹시 고프로 들어보셨나요? 지금 주가는 $1.70이에요.",
+   "top_news": "GoPro, AI 피벗 및 데이터 센터 진출 소식에 주가 급등"
+  },
+  {
+   "ticker": "GRRR",
+   "company_ko": "고릴라 테크놀로지 그룹",
+   "mode": "short",
+   "date": "2026-08-26",
+   "path": "data/on-demand/GRRR/2026-08-26",
+   "title": "경쟁사 대비 $14.04, 보합권 마감",
+   "top_news": "Gorilla Technology, 수익성 우려로 주가 하락"
+  },
+  {
+   "ticker": "ILMN",
+   "company_ko": "일루미나",
+   "mode": "short",
+   "date": "2026-07-07",
+   "path": "data/on-demand/ILMN/2026-07-07",
+   "title": "결론부터, ILMN $191.47 안착이에요",
+   "top_news": "Illumina, NovaSeq X 수요 및 임상 시퀀싱 모멘텀 강화"
+  },
+  {
+   "ticker": "INTU",
+   "company_ko": "인튜이트",
+   "mode": "short",
+   "date": "2026-08-27",
+   "path": "data/on-demand/INTU/2026-08-27",
+   "title": "전일 -3.24%, 현재 $345.88이에요",
+   "top_news": "Intuit, 예상치 상회하는 4분기 실적 발표에도 불구하고 2027년 성장률 둔화 전망으로 주가 하락"
+  },
+  {
+   "ticker": "META",
+   "company_ko": "메타 플랫폼스",
+   "mode": "short",
+   "date": "2026-09-15",
+   "path": "data/on-demand/META/2026-09-15",
+   "title": "다들 걱정했지만, $670.37에서 잘 버텨요",
+   "top_news": "Meta, 새로운 개인 AI 에이전트 'Muse' 출시로 월스트리트의 관심 집중"
+  },
+  {
+   "ticker": "MRNA",
+   "company_ko": "모더나",
+   "mode": "short",
+   "date": "2026-08-25",
+   "path": "data/on-demand/MRNA/2026-08-25",
+   "title": "모더나, 요즘 어떨까요? $138.89예요",
+   "top_news": "모더나, 에볼라 백신 1상 임상시험 시작 후 주가 상승"
+  },
+  {
+   "ticker": "NBIS",
+   "company_ko": "네비우스 그룹",
+   "mode": "short",
+   "date": "2026-08-27",
+   "path": "data/on-demand/NBIS/2026-08-27",
+   "title": "전일 종가 $221.29, 하루 +3.4% 반등",
+   "top_news": "Nebius 주식, 전환사채 발행 우려로 하락"
+  },
+  {
+   "ticker": "ORCL",
+   "company_ko": "오라클",
+   "mode": "short",
+   "date": "2026-09-01",
+   "path": "data/on-demand/ORCL/2026-09-01",
+   "title": "다들 흔들린다지만, $143.45에서 버티는 중이에요",
+   "top_news": "오라클, AI 데이터센터 투자로 자유 현금 흐름 급감 및 주가 하락"
+  },
+  {
+   "ticker": "SMCI",
+   "company_ko": "슈퍼 마이크로 컴퓨터",
+   "mode": "short",
+   "date": "2026-08-31",
+   "path": "data/on-demand/SMCI/2026-08-31",
+   "title": "왜 갑자기 $37.08에 멈췄을까요?",
+   "top_news": "Super Micro Computer, 2026년 6월 분기 매출 가이던스 상향 조정"
+  },
+  {
+   "ticker": "WEN",
+   "company_ko": "웬디스",
+   "mode": "short",
+   "date": "2026-08-24",
+   "path": "data/on-demand/WEN/2026-08-24",
+   "title": "넬슨 펠츠의 비공개 전환설 등장!",
+   "top_news": "넬슨 펠츠의 트라이언 펀드 매니지먼트, 웬디스 비공개 전환 추진 보도"
+  }
+ ]
+}
